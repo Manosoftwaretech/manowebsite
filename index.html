@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, viewport-fit=cover">
+  <!-- SEO Meta Tags -->
+  <title>MANO Technologies | IT & Security Solutions Tanzania | Smart Technology</title>
+  <meta name="description" content="MANO Technologies Ltd provides expert IT solutions: networking, CCTV, cybersecurity, software development, cloud & IT training in Tanzania. Secure, reliable & innovative.">
+  <meta name="keywords" content="IT solutions Tanzania, cybersecurity, CCTV installation, networking, software development, IT training, MANO Technologies, Dar es Salaam">
+  <meta name="author" content="MANO Technologies Ltd">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+  <meta name="revisit-after" content="7 days">
+  <link rel="canonical" href="https://www.manotechnologies.co.tz/">
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="MANO Technologies - Smart IT & Security Solutions">
+  <meta property="og:description" content="Leading provider of networking, CCTV, cybersecurity, software development, and IT training in Tanzania.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.manotechnologies.co.tz/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&h=630&fit=crop">
+  <meta property="og:site_name" content="MANO Technologies Ltd">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MANO Technologies - IT & Security Solutions">
+  <meta name="twitter:description" content="Innovative, secure, and reliable digital solutions for businesses in Africa.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&h=418&fit=crop">
+  <!-- Structured Data (JSON-LD) for Company & LocalBusiness -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "MANO Technologies Ltd",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600",
+      "logo": "https://www.manotechnologies.co.tz/logo.png",
+      "url": "https://www.manotechnologies.co.tz/",
+      "telephone": "+255754123456",
+      "email": "info@manotechnologies.co.tz",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Kinondoni",
+        "addressLocality": "Dar es Salaam",
+        "addressCountry": "TZ"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "-6.792354",
+        "longitude": "39.208328"
+      },
+      "openingHours": "Mo-Fr 08:00-17:00",
+      "priceRange": "$$",
+      "sameAs": [
+        "https://wa.me/255754123456",
+        "https://twitter.com/manotech"
+      ],
+      "description": "Full-service IT and Security Solutions company in Tanzania. We provide networking, CCTV surveillance, cybersecurity, software development, cloud solutions, and professional ICT training.",
+      "areaServed": "Tanzania, Africa",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "IT Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "IT Infrastructure & Networking" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CCTV & Security Systems" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Software Development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cybersecurity" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "IT Training" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "IT Support & Consultancy" } }
+        ]
+      }
+    }
+  </script>
+  <!-- Google Fonts + Font Awesome 6 -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Leaflet CSS for map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <!-- Sitemap hint: we'll add a robots meta, also create an XML sitemap reference (inline explanation) -->
+  <style>
+    /* All existing styles remain (unchanged for functionality) but we ensure accessibility and responsiveness */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background-color: #fefefe; color: #1e2a3e; line-height: 1.5; scroll-behavior: smooth; }
+    :root { --primary: #0a3d62; --primary-dark: #063048; --secondary: #1e6f5c; --accent: #289672; --light-bg: #f4f9fc; --gray-light: #eef2f6; --text-dark: #1e2a3e; --text-muted: #4a627a; --white: #ffffff; --shadow-sm: 0 10px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.02); --shadow-md: 0 20px 25px -12px rgba(0,0,0,0.08); }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    header { background: var(--white); box-shadow: 0 2px 12px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 1000; backdrop-filter: blur(2px); background: rgba(255,255,255,0.96); }
+    .nav-container { display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; flex-wrap: wrap; }
+    .logo h1 { font-size: 1.6rem; font-weight: 800; letter-spacing: -0.5px; color: var(--primary); display: flex; align-items: center; gap: 6px; }
+    .logo h1 i { font-size: 1.8rem; color: var(--secondary); }
+    .logo .brand-name { background: linear-gradient(135deg, #0a3d62 0%, #1e6f5c 100%); background-clip: text; -webkit-background-clip: text; color: transparent; }
+    .logo p { font-size: 0.7rem; color: var(--text-muted); font-weight: 500; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { text-decoration: none; font-weight: 600; color: var(--text-dark); transition: 0.2s; font-size: 1rem; }
+    .nav-links a:hover, .nav-links a.active { color: var(--secondary); }
+    .menu-icon { display: none; font-size: 2rem; cursor: pointer; color: var(--primary); width: 48px; height: 48px; align-items: center; justify-content: center; border-radius: 12px; }
+    section { padding: 5rem 0; }
+    .section-title { font-size: 2.2rem; font-weight: 700; margin-bottom: 1rem; color: var(--primary); position: relative; display: inline-block; }
+    .section-subtitle { font-size: 1rem; color: var(--text-muted); margin-bottom: 2.5rem; max-width: 680px; }
+    .bg-light { background-color: var(--light-bg); }
+    .hero { background: linear-gradient(135deg, #eef5fc 0%, #ffffff 100%); padding: 3rem 0 4rem; border-bottom: 1px solid rgba(0,0,0,0.03); }
+    .hero-content { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2rem; }
+    .hero-text { flex: 1; min-width: 260px; }
+    .hero-text h2 { font-size: 2.8rem; font-weight: 800; line-height: 1.2; color: var(--primary-dark); }
+    .hero-text .highlight { color: var(--secondary); }
+    .hero-text p { font-size: 1.1rem; margin: 1.5rem 0; color: var(--text-muted); max-width: 550px; }
+    .hero-slider { flex: 1; min-width: 280px; position: relative; border-radius: 28px; overflow: hidden; box-shadow: var(--shadow-md); background: #1e2a3e; }
+    .slider-container { position: relative; width: 100%; aspect-ratio: 4 / 3; }
+    .slide { position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.6s ease-in-out; object-fit: cover; }
+    .slide.active { opacity: 1; z-index: 1; }
+    .slider-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.5); color: white; border: none; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; z-index: 10; display: flex; align-items: center; justify-content: center; }
+    .slider-btn:hover { background: var(--secondary); }
+    .prev-btn { left: 12px; }
+    .next-btn { right: 12px; }
+    .dots { position: absolute; bottom: 15px; left: 0; right: 0; display: flex; justify-content: center; gap: 10px; z-index: 10; }
+    .dot { width: 10px; height: 10px; background: rgba(255,255,255,0.6); border-radius: 50%; cursor: pointer; }
+    .dot.active-dot { background: var(--secondary); transform: scale(1.2); }
+    .btn { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--secondary); color: white; padding: 0.8rem 1.8rem; border-radius: 40px; font-weight: 600; text-decoration: none; transition: 0.2s; }
+    .btn:hover { background: var(--accent); transform: translateY(-2px); }
+    .services-grid, .values-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem; }
+    .service-card { background: var(--white); border-radius: 24px; padding: 1.8rem; box-shadow: var(--shadow-sm); transition: all 0.25s ease; border: 1px solid #e9edf2; }
+    .service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+    .service-icon { font-size: 2.6rem; color: var(--secondary); margin-bottom: 1.2rem; }
+    .service-card h3 { font-size: 1.4rem; margin-bottom: 0.75rem; }
+    .service-detail-list { list-style: none; margin-top: 0.8rem; }
+    .service-detail-list li { font-size: 0.85rem; padding: 0.25rem 0; display: flex; align-items: center; gap: 8px; }
+    .why-card { background: white; border-radius: 20px; padding: 1.5rem; text-align: center; box-shadow: var(--shadow-sm); }
+    .why-card i { font-size: 2rem; color: var(--secondary); margin-bottom: 1rem; }
+    .core-list { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem; }
+    .core-badge { background: #e1f0ee; color: #1e6f5c; padding: 0.4rem 1.2rem; border-radius: 40px; font-weight: 600; font-size: 0.9rem; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .contact-info { background: white; border-radius: 28px; padding: 2rem; box-shadow: var(--shadow-sm); }
+    .contact-detail { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+    .contact-detail i { width: 44px; height: 44px; background: var(--light-bg); display: inline-flex; align-items: center; justify-content: center; border-radius: 60px; font-size: 1.3rem; color: var(--secondary); }
+    .map-container { height: 320px; border-radius: 24px; overflow: hidden; box-shadow: var(--shadow-sm); background: #eef; }
+    #contactMap { height: 100%; width: 100%; }
+    footer { background: var(--primary-dark); color: #cbd5e1; padding: 2rem 0; text-align: center; font-size: 0.85rem; }
+    .whatsapp-btn { background: #25D366; color: white; padding: 0.3rem 0.8rem; border-radius: 40px; display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
+    .simple-form input, .simple-form textarea { width: 100%; padding: 12px; margin: 0.5rem 0; border: 1px solid #ddd; border-radius: 18px; font-family: inherit; }
+    #sendMsgBtn { background: var(--secondary); border: none; color: white; padding: 0.7rem 1.5rem; border-radius: 40px; font-weight: 600; cursor: pointer; }
+    @media (max-width: 850px) {
+      .menu-icon { display: flex; }
+      .nav-links { position: fixed; top: 0; left: -100%; width: 80%; max-width: 320px; height: 100vh; background: white; flex-direction: column; padding: 5rem 2rem 2rem; gap: 2rem; transition: left 0.3s; z-index: 1001; border-radius: 0 20px 20px 0; }
+      .nav-links.active { left: 0; }
+      .hero-content { flex-direction: column; }
+      .hero-text h2 { font-size: 2rem; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .section-title { font-size: 1.8rem; }
+    }
+    .close-menu-btn { position: absolute; top: 1rem; right: 1rem; font-size: 1.8rem; background: none; border: none; color: var(--primary); cursor: pointer; }
+    body.menu-open { overflow: hidden; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav-container">
+    <div class="logo">
+      <h1>
+        <i class="fas fa-shield-haltered" aria-hidden="true"></i>
+        <span class="brand-name">MANO SOUTHWARETECH</span>
+      </h1>
+      <p>Smart Technology for Smart Business</p>
+    </div>
+    <div class="menu-icon" id="menuToggle" aria-label="Menu" role="button" tabindex="0">
+      <i class="fas fa-bars"></i>
+    </div>
+    <ul class="nav-links" id="navLinks" role="navigation">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <!-- Hero Section with slideshow -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>Innovative <span class="highlight">IT & Security</span> Solutions<br>for a Smarter Future</h1>
+          <p>MANO Technologies Ltd delivers networking, CCTV, cybersecurity, software development, cloud solutions, and professional ICT training across Tanzania & Africa.</p>
+          <a href="#services" class="btn">Explore Services <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="hero-slider" aria-label="Image slideshow of IT solutions">
+          <div class="slider-container" id="heroSlider">
+            <img class="slide active" src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&h=450&fit=crop" alt="Cybersecurity concept with digital shield" loading="eager">
+            <img class="slide" src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&h=450&fit=crop" alt="Network server infrastructure and cables" loading="lazy">
+            <img class="slide" src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=600&h=450&fit=crop" alt="CCTV security camera surveillance system" loading="lazy">
+            <img class="slide" src="https://images.unsplash.com/photo-1581092162384-8987c1e6495a?w=600&h=450&fit=crop" alt="Data center and IT support professionals" loading="lazy">
+            <button class="slider-btn prev-btn" id="prevSlide" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-btn next-btn" id="nextSlide" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+            <div class="dots" id="sliderDots"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Services summary (SEO friendly) -->
+  <section class="bg-light" aria-labelledby="core-services-heading">
+    <div class="container">
+      <h2 id="core-services-heading" class="section-title">Core IT Services</h2>
+      <p class="section-subtitle">End-to-end technology and security solutions tailored for your business.</p>
+      <div class="services-grid">
+        <div class="service-card"><i class="fas fa-network-wired service-icon" aria-hidden="true"></i><h3>Networking</h3><p>High-performance network infrastructure, router/switch config, WiFi & server setup.</p></div>
+        <div class="service-card"><i class="fas fa-video service-icon" aria-hidden="true"></i><h3>CCTV & Security</h3><p>Surveillance, biometrics, access control, intercom, 24/7 monitoring.</p></div>
+        <div class="service-card"><i class="fas fa-code service-icon" aria-hidden="true"></i><h3>Software Dev</h3><p>Websites, mobile apps, custom systems & database solutions.</p></div>
+        <div class="service-card"><i class="fas fa-shield-haltered service-icon" aria-hidden="true"></i><h3>Cybersecurity</h3><p>Network protection, data security, backup & risk assessment.</p></div>
+        <div class="service-card"><i class="fas fa-chalkboard-user service-icon" aria-hidden="true"></i><h3>IT Training</h3><p>CCNA, cybersecurity basics, programming & office apps.</p></div>
+        <div class="service-card"><i class="fas fa-headset service-icon" aria-hidden="true"></i><h3>IT Support</h3><p>Maintenance, consultancy, upgrades & technical support.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us + Values (SEO) -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Why Choose MANO Technologies</h2>
+      <p class="section-subtitle">Driven by core values that guarantee excellence and integrity.</p>
+      <div class="values-grid">
+        <div class="why-card"><i class="fas fa-lightbulb"></i><h3>Innovation</h3><p>Cutting-edge solutions for digital transformation.</p></div>
+        <div class="why-card"><i class="fas fa-handshake"></i><h3>Integrity</h3><p>Transparent, honest, and ethical business practices.</p></div>
+        <div class="why-card"><i class="fas fa-briefcase"></i><h3>Professionalism</h3><p>Certified experts, reliable delivery.</p></div>
+        <div class="why-card"><i class="fas fa-smile"></i><h3>Customer Satisfaction</h3><p>Tailored support & long-term partnership.</p></div>
+        <div class="why-card"><i class="fas fa-trophy"></i><h3>Excellence</h3><p>Result-driven, quality-assured services.</p></div>
+      </div>
+      <div style="margin-top: 3rem; background: var(--light-bg); border-radius: 30px; padding: 2rem; text-align: center;">
+        <h3>📞 Ready to work with us?</h3>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin-top: 1.5rem;">
+          <div><i class="fas fa-phone-alt"></i> <strong>Call:</strong> <a href="tel:+255754123456">+255 754 123 456</a></div>
+          <div><i class="fab fa-whatsapp"></i> <strong>WhatsApp:</strong> <a href="https://wa.me/255754123456?text=Hello%20MANO%20Technologies,%20I%20need%20IT%20solutions" target="_blank" rel="noopener" class="whatsapp-btn"><i class="fab fa-whatsapp"></i> Chat now</a></div>
+          <div><i class="fas fa-envelope"></i> <strong>Email:</strong> <a href="mailto:info@manotechnologies.co.tz">info@manotechnologies.co.tz</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us with Vision, Mission -->
+  <section id="about" class="bg-light">
+    <div class="container">
+      <h2 class="section-title">About MANO Technologies Ltd</h2>
+      <div style="display: flex; flex-direction: column; gap: 2rem;">
+        <div>
+          <h3>Company Profile</h3>
+          <p>MANO Technologies Ltd is a full-service Information Technology and Security Solutions company dedicated to delivering smart, reliable, and secure digital solutions. We provide networking, CCTV surveillance systems, cybersecurity, software development, IT consultancy, cloud solutions, and professional ICT training to businesses, organizations, and individuals across Tanzania and Africa. <strong>We deliver smart technology for smart business.</strong></p>
+        </div>
+        <div class="values-grid" style="grid-template-columns: repeat(auto-fit, minmax(240px,1fr));">
+          <div style="background:white; border-radius: 20px; padding:1.5rem;"><i class="fas fa-globe" style="font-size:2rem; color: var(--secondary);"></i><h3>🌍 Vision</h3><p>To become a leading technology and security solutions provider in Tanzania and across Africa.</p></div>
+          <div style="background:white; border-radius: 20px; padding:1.5rem;"><i class="fas fa-bullseye" style="font-size:2rem; color: var(--secondary);"></i><h3>🎯 Mission</h3><p>To deliver innovative, secure, and reliable technology solutions that help businesses and institutions grow through digital transformation.</p></div>
+        </div>
+        <div>
+          <h3>⭐ Core Values</h3>
+          <div class="core-list">
+            <span class="core-badge">Innovation</span><span class="core-badge">Integrity</span><span class="core-badge">Professionalism</span><span class="core-badge">Customer Satisfaction</span><span class="core-badge">Excellence</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detailed Services section -->
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title">Complete IT & Security Solutions</h2>
+      <p class="section-subtitle">Tailored services covering every digital need for your organization.</p>
+      <div class="service-card" style="margin-bottom: 1.8rem;"><h3><i class="fas fa-network-wired"></i> IT Infrastructure & Networking</h3><ul class="service-detail-list"><li><i class="fas fa-check-circle"></i> Network installation & configuration</li><li>Router & switch configuration</li><li>WiFi & internet setup</li><li>Server installation & management</li></ul></div>
+      <div class="service-card" style="margin-bottom: 1.8rem;"><h3><i class="fas fa-video"></i> CCTV & Security Systems</h3><ul class="service-detail-list"><li>CCTV installation & maintenance</li><li>Biometric systems & time attendance</li><li>Access control systems</li><li>Intercom & security monitoring</li></ul></div>
+      <div class="service-card" style="margin-bottom: 1.8rem;"><h3><i class="fas fa-laptop-code"></i> Software Development</h3><ul class="service-detail-list"><li>Website development</li><li>Custom system development (ERP, CRM)</li><li>Mobile apps (iOS/Android)</li><li>Database systems & cloud integration</li></ul></div>
+      <div class="service-card" style="margin-bottom: 1.8rem;"><h3><i class="fas fa-shield-virus"></i> Cybersecurity</h3><ul class="service-detail-list"><li>Network security assessments & firewalls</li><li>Data protection & encryption</li><li>System security hardening</li><li>Backup & disaster recovery</li></ul></div>
+      <div class="service-card" style="margin-bottom: 1.8rem;"><h3><i class="fas fa-chalkboard"></i> IT Training</h3><ul class="service-detail-list"><li>Basic computer & digital literacy</li><li>Networking (CCNA track)</li><li>Cybersecurity basics</li><li>Programming & office applications</li></ul></div>
+      <div class="service-card"><h3><i class="fas fa-tools"></i> IT Support & Consultancy</h3><ul class="service-detail-list"><li>Maintenance & hardware repair</li><li>Technical support (on-site/remote)</li><li>System upgrades & migration</li><li>Strategic IT consultancy</li></ul></div>
+    </div>
+  </section>
+
+  <!-- Contact Page with location map -->
+  <section id="contact" class="bg-light">
+    <div class="container">
+      <h2 class="section-title">Contact MANO Technologies</h2>
+      <p class="section-subtitle">Reach out for inquiries, quotes, or technical support.</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-detail"><i class="fas fa-phone-alt"></i><div><strong>Phone</strong><br><a href="tel:+255754123456">+255 754 123 456</a></div></div>
+          <div class="contact-detail"><i class="fab fa-whatsapp"></i><div><strong>WhatsApp</strong><br><a href="https://wa.me/255754123456?text=Hello%20MANO%20Technologies,%20I%20need%20assistance" target="_blank" rel="noopener">+255 754 123 456 (Click to chat)</a></div></div>
+          <div class="contact-detail"><i class="fas fa-envelope"></i><div><strong>Email</strong><br><a href="mailto:info@manotechnologies.co.tz">info@manotechnologies.co.tz</a></div></div>
+          <div class="contact-detail"><i class="fas fa-map-marker-alt"></i><div><strong>Head Office</strong><br>Kinondoni, Dar es Salaam, Tanzania</div></div>
+          <div class="simple-form"><p><strong>Quick message</strong></p><input type="text" placeholder="Your name" id="msgName"><input type="email" placeholder="Email address" id="msgEmail"><textarea rows="2" placeholder="Tell us about your project..." id="msgText"></textarea><button id="sendMsgBtn">Send Inquiry <i class="fas fa-paper-plane"></i></button></div>
+        </div>
+        <div><div class="map-container"><div id="contactMap" title="MANO Technologies location map"></div></div><p style="margin-top: 0.75rem;"><i class="fas fa-location-dot"></i> Mikocheni B, Dar es Salaam – Tanzania</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container"><p>© 2025 MANO Technologies Ltd — Smart Technology for Smart Business | All rights reserved.</p><p>📧 info@manotechnologies.co.tz | 📞 +255 754 123 456</p><p><a href="#home" style="color:#cbd5e1;">Back to top</a></p></div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+  (function() {
+    // Slideshow logic
+    const slides = document.querySelectorAll('.slide');
+    const prevBtn = document.getElementById('prevSlide');
+    const nextBtn = document.getElementById('nextSlide');
+    const dotsContainer = document.getElementById('sliderDots');
+    let currentIndex = 0, slideInterval;
+    function updateSlidesAndDots() { slides.forEach((s, i) => s.classList.toggle('active', i === currentIndex)); document.querySelectorAll('.dot').forEach((d, i) => d.classList.toggle('active-dot', i === currentIndex)); }
+    function goToSlide(i) { if (i < 0) i = slides.length - 1; if (i >= slides.length) i = 0; currentIndex = i; updateSlidesAndDots(); resetInterval(); }
+    function nextSlide() { goToSlide(currentIndex + 1); }
+    function prevSlide() { goToSlide(currentIndex - 1); }
+    function resetInterval() { if (slideInterval) clearInterval(slideInterval); slideInterval = setInterval(nextSlide, 5000); }
+    if (slides.length && dotsContainer) { slides.forEach((_, idx) => { let dot = document.createElement('div'); dot.classList.add('dot'); if (idx === currentIndex) dot.classList.add('active-dot'); dot.addEventListener('click', () => goToSlide(idx)); dotsContainer.appendChild(dot); }); prevBtn?.addEventListener('click', () => { prevSlide(); resetInterval(); }); nextBtn?.addEventListener('click', () => { nextSlide(); resetInterval(); }); resetInterval(); }
+
+    // Mobile menu
+    const menuToggle = document.getElementById('menuToggle'), navLinks = document.getElementById('navLinks'), body = document.body;
+    function closeMenu() { if (navLinks.classList.contains('active')) { navLinks.classList.remove('active'); body.classList.remove('menu-open'); document.querySelector('.close-menu-btn')?.remove(); } }
+    function openMenu() { if (!navLinks.classList.contains('active')) { navLinks.classList.add('active'); body.classList.add('menu-open'); if (!document.querySelector('.close-menu-btn')) { let closeBtn = document.createElement('button'); closeBtn.innerHTML = '<i class="fas fa-times"></i>'; closeBtn.className = 'close-menu-btn'; closeBtn.addEventListener('click', closeMenu); navLinks.appendChild(closeBtn); } } }
+    menuToggle?.addEventListener('click', (e) => { e.stopPropagation(); navLinks.classList.contains('active') ? closeMenu() : openMenu(); });
+    document.querySelectorAll('.nav-links a').forEach(link => link.addEventListener('click', closeMenu));
+    document.addEventListener('click', (e) => { if (navLinks.classList.contains('active') && !navLinks.contains(e.target) && !menuToggle.contains(e.target)) closeMenu(); });
+
+    // Map
+    let mapInitialized = false;
+    function initMap() { if (mapInitialized) return; const el = document.getElementById('contactMap'); if (!el) return; const map = L.map('contactMap').setView([-6.792354, 39.208328], 14); L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', { attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a>', subdomains: 'abcd', maxZoom: 19 }).addTo(map); L.marker([-6.792354, 39.208328]).addTo(map).bindPopup('<b>MANO Technologies Ltd</b><br>Kinondoni, Dar es Salaam').openPopup(); mapInitialized = true; }
+    const contactSec = document.getElementById('contact'); if (contactSec) { const obs = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) { initMap(); obs.disconnect(); } }); }, { threshold: 0.2 }); obs.observe(contactSec); } else window.addEventListener('load', initMap);
+
+    document.getElementById('sendMsgBtn')?.addEventListener('click', () => { let n = document.getElementById('msgName')?.value.trim(), e = document.getElementById('msgEmail')?.value.trim(), m = document.getElementById('msgText')?.value.trim(); if (n && e && m) { alert(`Thank you ${n}! Your message has been received.`); document.getElementById('msgName').value = ''; document.getElementById('msgEmail').value = ''; document.getElementById('msgText').value = ''; } else alert('Please fill all fields.'); });
+    window.addEventListener('scroll', () => { let current = ''; const pos = window.scrollY + 150; document.querySelectorAll('section[id]').forEach(s => { if (pos >= s.offsetTop && pos < s.offsetTop + s.offsetHeight) current = s.id; }); document.querySelectorAll('.nav-links a').forEach(link => { link.classList.remove('active'); if (link.getAttribute('href')?.substring(1) === current) link.classList.add('active'); }); });
+  })();
+</script>
+</body>
+</html>
